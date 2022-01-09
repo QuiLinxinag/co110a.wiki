@@ -112,3 +112,4 @@ CHIP DMux {
 }
 ```
 ## 圖片
+![](https://raw.githubusercontent.com/QuiLinxinag/co110a/master/hw1/bce2022110.png)
