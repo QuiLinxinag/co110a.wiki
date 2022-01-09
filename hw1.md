@@ -111,3 +111,5 @@ CHIP DMux {
     And(a=in,b=sel,out=b);
 }
 ```
+## 圖片
+![](https://ibb.co/bB4HdB8)
