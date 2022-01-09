@@ -175,6 +175,8 @@ CHIP DMux8Way {
     DMux(in=t2, sel=sel[1], a=g, b=h);
 }
 ```
+## 圖
+![](https://raw.githubusercontent.com/QuiLinxinag/co110a/master/hw2/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-10%20070354.png)
 ## 迪摩根定律
 
 ##七段顯示器--e
