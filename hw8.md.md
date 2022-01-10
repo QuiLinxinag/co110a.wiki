@@ -63,5 +63,5 @@ Or16(a=false, b=instruction, out[15]=isC,out[12]=aa,out[11]=c1,out[10]=c2,out[9]
     PC(in=ra,load=pcload,inc=true,reset=reset,out[0..14]=pc);
 }
 ```
-##圖
+## 圖
 ![](https://raw.githubusercontent.com/QuiLinxinag/co110a/master/hw8/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-01-10%20194600.png)
